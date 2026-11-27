@@ -165,7 +165,7 @@ Keep the controls you use most within reach.
 
 ## Getting started
 
-Once the public installer is available:
+Install and set up OMSC:
 
 1. Download `OldManStreamCompanion-Setup-X.Y.Z.exe` from the
    [official Releases page](https://github.com/DeeJai1/OldMan-Stream-Companion-Public/releases)
