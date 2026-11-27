@@ -17,9 +17,9 @@ accounts, and keep your settings, media and stream history on your own computer.
 [Chat command reference](https://oldmanstreamcompanion.com/commands/) ·
 [Discord community](https://discord.gg/SG4fTGx7cP)
 
-> **Public download: Coming Soon.** The Windows installer will appear on this
-> repository's Releases page when the public release is ready. Visit the
-> [official website](https://oldmanstreamcompanion.com/) for launch information.
+> **OMSC 1.0 is out now!** [Download the Windows installer](https://github.com/DeeJai1/OldMan-Stream-Companion-Public/releases/download/v1.0.0/OldManStreamCompanion-Setup-1.0.0.exe)
+> or view the [release notes, scan reports and SHA-256 checksums](https://github.com/DeeJai1/OldMan-Stream-Companion-Public/releases/tag/v1.0.0).
+> No GitHub account is required. The [official website](https://oldmanstreamcompanion.com/#download) also provides a Cloudflare backup download.
 
 ---
 
@@ -155,7 +155,7 @@ Keep the controls you use most within reach.
 ### Community discovery, backups & support tools
 
 - **Streamer Directory:** choose whether to list your Twitch channel, discover
-  other participating streamers and see who is live. Listing is opt-in.
+  other participating streamers and see who is live. New installations list your connected Twitch channel by default; turn off “List my channel” in Streamer Directory to remove it. Existing installations retain their choice.
 - **Backup & Restore:** export supported settings and data, keep a recovery copy,
   or restore them when moving to another computer. Portable backups omit
   machine-bound Twitch and Spotify authentication tokens, so reconnect accounts
@@ -194,16 +194,21 @@ still apply. Keep the OMSC application running while using its live stream tools
 ## Downloads & updates
 
 This is the official public distribution repository for OldMan Stream Companion.
-Published Windows releases will include:
+Published Windows releases include:
 
 | File | Purpose |
 | --- | --- |
 | `OldManStreamCompanion-Setup-X.Y.Z.exe` | Windows installer for setting up OMSC. |
 | `OldManStreamCompanion-win-x64-vX.Y.Z.zip` | Application package used by the updater. |
-| `OldManStreamCompanion-win-x64-vX.Y.Z.zip.sha256` | SHA-256 checksum used to verify the update package. |
+| Installer and update ZIP `.sha256` files | SHA-256 checksums for verifying the matching downloads. |
+| `OldManStreamCompanion-Security-Scan-vX.Y.Z.json` / `.md` | Exact-file Microsoft Defender scan reports. |
 
 Existing installations can check for public updates inside OMSC. Keep a backup
 of important settings and media before major changes.
+
+OMSC does not currently have a Windows publisher code-signing certificate. SmartScreen may show an unrecognised-app or unknown-publisher warning. This is separate from a malware detection; inspect the matching scan report and checksum, and investigate any antivirus detection.
+
+Optional usage statistics are on by default and can be disabled in **Settings & Tools → Help → Privacy & Usage Statistics**. They report saved module/style choices and app versions, with pseudonymous identifiers to deduplicate reporting accounts; chat messages, credentials and custom media are excluded. Public Streamer Directory listing is separate and can be turned off in Streamer Directory.
 
 ## Get help & share ideas
 
@@ -215,6 +220,8 @@ ideas from other streamers.
 When reporting a problem, include your OMSC version, what you were trying to do,
 what happened and any steps that reproduce it. Keep account tokens, passwords
 and private connection settings out of public reports.
+
+OMSC is built by a solo developer and is free to use. Optional [Ko-fi support](https://ko-fi.com/oldmansc) helps me continue developing it; donations are never required.
 
 ## Licence
 
