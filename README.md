@@ -17,8 +17,8 @@ accounts, and keep your settings, media and stream history on your own computer.
 [Chat command reference](https://oldmanstreamcompanion.com/commands/) ·
 [Discord community](https://discord.gg/SG4fTGx7cP)
 
-> **OMSC 1.0 is out now!** [Download the Windows installer](https://github.com/DeeJai1/OldMan-Stream-Companion-Public/releases/download/v1.0.0/OldManStreamCompanion-Setup-1.0.0.exe)
-> or view the [release notes, scan reports and SHA-256 checksums](https://github.com/DeeJai1/OldMan-Stream-Companion-Public/releases/tag/v1.0.0).
+> **OMSC 1.0.1 is out now!** [Download the Windows installer](https://github.com/DeeJai1/OldMan-Stream-Companion-Public/releases/download/v1.0.1/OldManStreamCompanion-Setup-1.0.1.exe)
+> or view the [release notes, scan reports and SHA-256 checksums](https://github.com/DeeJai1/OldMan-Stream-Companion-Public/releases/tag/v1.0.1).
 > No GitHub account is required. The [official website](https://oldmanstreamcompanion.com/#download) also provides a Cloudflare backup download.
 
 ---
